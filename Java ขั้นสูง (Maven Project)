@@ -1,5 +1,4 @@
-
-นี่คือโค้ดต้นแบบทั้งหมดที่ท่านต้องการครับ
+npm i @peppermint-design/devreadykit
 โครงสร้างโปรเจกต์ (Project Structure)
 ultimate-fusion/
 ├── pom.xml
